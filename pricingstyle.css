@@ -60,10 +60,10 @@ button {
 
 .card:hover {
     transform: scale(1.05);
-    box-shadow: 0 8px 24px rgba(0,0,0,0.15)
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
 }
 
-.plans .card:nth-child(2){
+.plans .card:nth-child(2):hover{
     transform: scale(1.1);
     box-shadow: 0 15px 25px rgba(0,0,0,0.25);
 }
@@ -72,9 +72,9 @@ button:hover {
     background-color: #8a0c4f;
 }
 
-@media (max-width: 768px) {
+@media (min-width: 768px) {
     .plans {
-        flex-direction: column;
+        flex-direction: row;
         padding: 40px;
     } 
     .card {
